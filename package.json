@@ -2,9 +2,9 @@
   "name": "donate.noisebridge.net",
   "type": "module",
   "private": true,
-  "packageManager": "bun@1.4.4",
+  "packageManager": "bun@1.4.5",
   "engines": {
-    "bun": "1.4.4"
+    "bun": "1.4.5"
   },
   "scripts": {
     "dev": "watchexec -r -w src/ -- bun src/server.ts",
@@ -26,7 +26,7 @@
     "@playwright/test": "^1.64.1",
     "@stripe/stripe-js": "^10.2.1",
     "@types/bmp-js": "^0.1.2",
-    "@types/bun": "1.4.4",
+    "@types/bun": "1.4.5",
     "@types/ws": "^8.18.2",
     "happy-dom": "^21.0.4",
     "playwright": "^1.64.1"
